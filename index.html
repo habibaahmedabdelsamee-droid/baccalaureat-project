@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المشروع الثالث</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="progress-bar" id="progress-bar"></div>
+
+    <header class="main-header" id="top">
+        <div class="header-top">
+            <span class="badge">البكالوريا المصرية | الفصل ٢/٢ | مجموعة برمجيات الأفق</span>
+            <div class="header-actions">
+                <button id="toggle-all-btn" class="action-btn" type="button">فتح الكل</button>
+                <button id="theme-toggle" class="theme-btn" type="button">الوضع الليلي</button>
+            </div>
+        </div>
+
+        <h1 class="project-title">المشروع الثالث: التسلسل الهيكلي لتقنيات الذكاء الاصطناعي<br><span>(AI, ML, DL, GenAI)</span></h1>
+
+        <div class="main-question-box">
+            <h2>السؤال الرئيسي:</h2>
+            <p>إلى أي مدى يختلف دور المبرمج في كتابة القواعد صراحةً (البرمجة التقليدية) عن دوره في تدريب نموذج تعلم آلي عند حل المشكلة نفسها، مثل تصنيف رسائل البريد الإلكتروني المزعجة؟</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <aside class="sidebar">
+            <h3>الأسئلة الفرعية</h3>
+            <p class="hint">اضغط على السؤال لفتح أو إغلاق مكان الشرح والصورة</p>
+            <ul class="quick-nav">
+                <li><a href="#sub-q1" data-nav="sub-q1">1. السؤال الفرعي الأول</a></li>
+                <li><a href="#sub-q2" data-nav="sub-q2">2. السؤال الفرعي الثاني</a></li>
+                <li><a href="#sub-q3" data-nav="sub-q3">3. السؤال الفرعي الثالث</a></li>
+                <li><a href="#sub-q4" data-nav="sub-q4">4. السؤال الفرعي الرابع</a></li>
+            </ul>
+        </aside>
+
+        <section class="content-area">
+            <div id="sub-q1" class="qa-item">
+                <button class="qa-question" type="button">
+                    <span class="q-num">1</span>
+                    <span class="q-text">وضّح كيف يحل المبرمج مشكلة تصنيف البريد المزعج بالبرمجة التقليدية (قواعد مكتوبة صراحة)، وما مهامه في ذلك.</span>
+                    <span class="q-toggle">+</span>
+                </button>
+                <div class="qa-answer">
+                    <div class="qa-media">
+                        <img src="jpg.1.webp" alt="1">
+                    </div>
+                    <p>EXPLANATION_1</p>
+                </div>
+            </div>
+
+            <div id="sub-q2" class="qa-item">
+                <button class="qa-question" type="button">
+                    <span class="q-num">2</span>
+                    <span class="q-text">اشرح دور المبرمج في تدريب نموذج تعلم آلي بإشراف لتصنيف رسائل البريد المزعجة، ثم وضّح كيف تؤثر جودة البيانات المسمّاة في دقة التصنيف.</span>
+                    <span class="q-toggle">+</span>
+                </button>
+                <div class="qa-answer">
+                    <div class="qa-media">
+                        <img src="jpg.2.jpg" alt="2">
+                    </div>
+                    <p>EXPLANATION_2</p>
+                </div>
+            </div>
+
+            <div id="sub-q3" class="qa-item">
+                <button class="qa-question" type="button">
+                    <span class="q-num">3</span>
+                    <span class="q-text">قارن بين دور المبرمج في كتابة القواعد صراحةً ودوره في تدريب نموذج تعلم آلي عند حل مشكلة تصنيف البريد المزعج، من حيث ثلاثة معايير: المهام الرئيسة التي يقوم بها، ونوع المدخلات التي يعتمد عليها (قواعد أم بيانات).</span>
+                    <span class="q-toggle">+</span>
+                </button>
+                <div class="qa-answer">
+                    <div class="qa-media">
+                        <img src="jpg.3.jpg" alt="3">
+                    </div>
+                    <p>EXPLANATION_3</p>
+                </div>
+            </div>
+
+            <div id="sub-q4" class="qa-item">
+                <button class="qa-question" type="button">
+                    <span class="q-num">4</span>
+                    <span class="q-text">قيّم إلى أي مدى يتغير دور المبرمج في عصر الذكاء الاصطناعي التوليدي (GenAI)، مع بيان مشكلة "الهلوسة" وكيف يتحقق المبرمج من صحة المخرجات.</span>
+                    <span class="q-toggle">+</span>
+                </button>
+                <div class="qa-answer">
+                    <div class="qa-media">
+                        <img src="jpg.4.jpg" alt="4">
+                    </div>
+                    <p>EXPLANATION_4</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <button id="scroll-top-btn" class="scroll-top-btn" type="button">أعلى الصفحة</button>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h4>بيانات المشروع</h4>
+                <p><strong>اسم المشروع:</strong> المشروع الثالث</p>
+                <p><strong>اسم المجموعة:</strong> برمجيات الأفق</p>
+                <p><strong>النظام التعليمي:</strong> البكالوريا المصرية</p>
+                <p><strong>الفصل:</strong> ٢/٢</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>الإشراف والإدارة</h4>
+                <p><strong>اسم المديرة:</strong> شرين انور</p>
+                <p><strong>اسم المشرف:</strong> مس مها صابر</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>الطلاب المشاركون</h4>      
+                <ul class="team-list">
+                    <li>حبيبه احمد عبد السميع</li>
+                    <li>رحمه عادل السيد</li>
+                    <li>مريم محمود صلاح</li>
+                    <li>جني خالد عبدالرازق</li>
+                    <li>ميار محمود محمد</li>
+                    <li>هدير علي شعبان</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>مجموعة برمجيات الأفق - المشروع الثالث - البكالوريا المصريه -  2026 - 2027 </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
